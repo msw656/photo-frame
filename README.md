@@ -1,4 +1,4 @@
-<img width="975" height="707" alt="image" src="https://github.com/user-attachments/assets/4ac6f51b-1cbd-43c2-8929-394263be1cd5" /># 留白 · 照片边框
+# 留白 · 照片边框
 
 一款在浏览器中运行的照片边框与文字排版工具。选择照片后，可以调整边框、文字和画布，并导出处理后的图片。
 
